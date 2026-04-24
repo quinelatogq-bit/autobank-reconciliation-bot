@@ -1,0 +1,5 @@
+transaction_id,date,client_name,expected_amount
+TXN001,2026-04-01,Client A,1500.00
+TXN002,2026-04-02,Client B,2400.00
+TXN003,2026-04-03,Client C,1800.00
+TXN007,2026-04-07,Client G,700.00

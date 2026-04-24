@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: autobank_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: autobank_user
+      POSTGRES_PASSWORD: autobank_password
+      POSTGRES_DB: autobank_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - autobank_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  autobank_postgres_data:
