@@ -1,0 +1,7 @@
+venv/
+_pycache_/
+*.pyc
+.git/
+.env
+.DS_Store
+reconciliation_report.csv
